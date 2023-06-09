@@ -5,7 +5,8 @@
 * 3d mesh green builder
 * keep score
 * tournaments
-* scorecard layout for course
+* ~~scorecard layout for course~~
 * select a color for the course scorecard highlight
 * camera tracking of ball paths for practice
 * video walkthrough of hole
+
