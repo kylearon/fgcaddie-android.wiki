@@ -1,6 +1,6 @@
 * button to only show the notes and not the pictures
 * custom text buttons for typing notes
-* button to go to next hole
+* ~~button to go to next hole~~
 * green drawing wizard
 * 3d mesh green builder
 * keep score
